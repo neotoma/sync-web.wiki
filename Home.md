@@ -1,1 +1,1 @@
-Welcome to the sync-web wiki!
+- [Pull request instructions](https://github.com/neotoma/sync-web/wiki/Pull-request-instructions)
